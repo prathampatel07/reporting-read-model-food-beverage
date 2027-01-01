@@ -1,0 +1,7 @@
+# Minimal Day 1 baseline dependencies.
+# Database drivers, ORM, synchronization, locale, and load-testing packages
+# will be added incrementally starting Day 2.
+python-dotenv>=1.0.1
+
+# Development and testing
+pytest>=8.0.0

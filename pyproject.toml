@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reporting-read-model-food-beverage"
+version = "0.1.0"
+description = "Separate reporting read model for a 12-outlet cloud-kitchen network, designed to isolate analytical workloads from transactional operations."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+    { name = "prathampatel07", email = "pratham.kiyadara@gmail.com" },
+]
+keywords = [
+    "reporting",
+    "read-model",
+    "cqrs",
+    "analytics",
+    "food-and-beverage",
+    "cloud-kitchen",
+]
+dependencies = [
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
